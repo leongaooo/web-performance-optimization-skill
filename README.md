@@ -1,5 +1,7 @@
 # Web 性能优化 Skill
 
+![verify](https://github.com/leongaooo/web-performance-optimization-skill/actions/workflows/verify.yml/badge.svg)
+
 **把「页面慢」翻译成「用户在等哪个可用点、哪段等得最久」，然后只做一个能推翻自己的实验，同条件复测。**
 
 一个给 AI 编码代理（Claude Code / Codex / Cursor / Gemini CLI 等）用的中文技能。它不追分数、不做全量审计：先拿到业务起止事件，再用最小可逆实验验证，最后用同一条件报前后值。
@@ -57,6 +59,12 @@ git clone https://github.com/leongaooo/web-performance-optimization-skill.git "$
 想只给某个项目用，把目录放进项目根的 `.claude/skills/` 或 `.agents/skills/`。
 
 ## 四行验收
+
+一条命令跑完下面四项，缺项就退出码非 0（CI 每次提交都跑同一份）：
+
+```sh
+python -B scripts/verify.py
+```
 
 | 检查 | 期望 |
 | --- | --- |
@@ -146,6 +154,8 @@ references/experiments.md       加载/缓存/SSR/水合/交互的具体实验
 references/recovery-case.md     握手、轮询、设备状态与恢复时序
 scripts/har_summary.py          离线 HAR 汇总（标准库，只输出固定字段）
 scripts/test_har_summary.py     6 个用例，python -B scripts/test_har_summary.py
+scripts/verify.py               四行验收脚本，CI 与本地同一份
+.github/workflows/verify.yml    Ubuntu × Python 3.9/3.12/3.13 跑单测与验收
 evals/evals.json                评测题与判定点
 examples/demo-orders.har        可公开的最小样例
 case/                           自证案例：页面 + 服务器 + 采集脚本 + HAR
