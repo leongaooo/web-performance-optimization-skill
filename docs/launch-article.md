@@ -1,6 +1,7 @@
 # 我让 AI 先算"用户在等什么"，再谈性能优化
 
-> 草稿 · 用于掘金（中文）与 DEV.to（英文见 [launch-article.en.md](launch-article.en.md)）
+> 已发布（中文）：https://juejin.cn/post/7724997962058432552
+> 英文版草稿见 [launch-article.en.md](launch-article.en.md)，待发 DEV.to。
 > 原则：只写这次真的跑出来的数字；没验证的部分标明没验证。
 
 ## 一、常见的错误处方
