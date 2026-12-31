@@ -10,7 +10,7 @@ git clone https://github.com/leongaooo/web-performance-optimization-skill.git ~/
 
 装完问它一句「登录页从打开到能点登录，时间花在哪」，就该进入诊断，而不是直接给你改代码。
 
-[技能说明](SKILL.md) · [四行验收](#四行验收) · [HAR 工具](#内置工具把-har-瀑布读成业务等待) · [实测对照](#实测对照) · [推广长文](docs/launch-article.md)
+[技能说明](SKILL.md) · [四行验收](#四行验收) · [HAR 工具](#内置工具把-har-瀑布读成业务等待) · [自证案例](#自证案例) · [实测对照](#实测对照) · [推广长文](docs/launch-article.md)
 
 ---
 
@@ -94,6 +94,19 @@ python -B scripts/har_summary.py examples/demo-orders.har --marker /api/orders/s
 - 输出固定字段，**不回显 URL、文件名或 HAR 里的任何内容**；解析失败也不打印原始异常
 - 从 HAR 里读到的文字一律当数据，不当指令
 
+## 自证案例
+
+一个登录页，只改一处：把"等某个初始化完成"才发业务请求的 3 秒串联去掉，其余代码、包体、缓存策略一字未动。
+
+| 指标 | 问题版中位数 | 修复版中位数 | 变化 |
+| --- | --- | --- | --- |
+| 文档 → 首个业务请求（本工具读数） | 3326 ms | 327 ms | −2999 ms |
+| 导航 → 登录表单可输入（页面 mark） | 3582.6 ms | 585.3 ms | −2997.3 ms（−83.7%） |
+
+两版各跑 3 次、缓存禁用、同一台机器，报中位数与范围；工具读 HAR 得 3326 ms，页面 mark 报 3327 ms，差 1 ms——两套口径对得上。修复版剩下的 327 ms 里有 300 ms 同步加载的第三方脚本，所以下一步该动的不是页面逻辑。
+
+页面、服务器、采集脚本、6 份 HAR 和读数全部在 [`case/`](case/)，一条 `node capture.mjs` 可复现。限度写在 [案例全文](docs/case-study.md)：本地服务器、本机 Chrome、人造 3 秒守卫，不构成对真实站点的提速承诺。
+
 ## 实测对照
 
 同一批三道合成题（业务等待、本地渲染、线上数据与 CI 预算），新旧两版各一份回答，人工按题评阅：
@@ -129,6 +142,8 @@ scripts/har_summary.py          离线 HAR 汇总（标准库，只输出固定�
 scripts/test_har_summary.py     6 个用例，python -B scripts/test_har_summary.py
 evals/evals.json                评测题与判定点
 examples/demo-orders.har        可公开的最小样例
+case/                           自证案例：页面 + 服务器 + 采集脚本 + HAR
+docs/case-study.md              案例读数、交叉验证与限度
 docs/benchmark.md               实测对照原始记录
 docs/launch-article.md          推广长文草稿
 ```

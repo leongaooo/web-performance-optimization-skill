@@ -1,0 +1,13 @@
+{
+  "name": "web-perf-case",
+  "private": true,
+  "type": "module",
+  "description": "Reproducible before/after case for the web-performance-optimization skill",
+  "scripts": {
+    "serve": "node server.mjs",
+    "capture": "node capture.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "^26.3.0"
+  }
+}

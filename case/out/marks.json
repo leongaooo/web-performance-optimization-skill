@@ -1,0 +1,48 @@
+{
+  "guarded": [
+    {
+      "run": 1,
+      "marks": {
+        "first-request": 3327,
+        "usable": 3582.6
+      }
+    },
+    {
+      "run": 2,
+      "marks": {
+        "first-request": 3331.9,
+        "usable": 3590.7
+      }
+    },
+    {
+      "run": 3,
+      "marks": {
+        "first-request": 3316.6,
+        "usable": 3573.5
+      }
+    }
+  ],
+  "fixed": [
+    {
+      "run": 1,
+      "marks": {
+        "first-request": 327,
+        "usable": 591.7
+      }
+    },
+    {
+      "run": 2,
+      "marks": {
+        "first-request": 317.5,
+        "usable": 580.8
+      }
+    },
+    {
+      "run": 3,
+      "marks": {
+        "first-request": 320.1,
+        "usable": 585.3
+      }
+    }
+  ]
+}
