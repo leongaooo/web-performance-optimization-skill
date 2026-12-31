@@ -33,7 +33,13 @@ git clone https://github.com/leongaooo/web-performance-optimization-skill.git ~/
 
 ## 安装
 
-技能目录名必须是 `web-performance-optimization`，宿主才认得出它。
+不想装 git 的话，用技能分发 CLI 一条命令（会自动落到宿主的技能目录，目录名已对齐）：
+
+```sh
+npx skills add leongaooo/web-performance-optimization-skill
+```
+
+手动装时，技能目录名必须是 `web-performance-optimization`，宿主才认得出它。
 
 | 宿主 | 全局目录 | 一条命令 |
 | --- | --- | --- |

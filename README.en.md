@@ -20,7 +20,13 @@ Does not trigger on: server-only work, SQL, load testing, bundle-size inventory,
 
 ## Install
 
-The directory must be named `web-performance-optimization`.
+One command through the skills CLI (lands in your host's skills directory):
+
+```sh
+npx skills add leongaooo/web-performance-optimization-skill
+```
+
+Or clone manually — the directory must be named `web-performance-optimization`.
 
 | Host | Global path |
 | --- | --- |
