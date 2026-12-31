@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web 性能优化"
+  short_description: "诊断网页首屏、弱网启动与交互卡顿，按业务可用时间验证优化效果"
+  default_prompt: "请用 $web-performance-optimization 分析页面从打开到可操作的瓶颈，并按相同条件验证优化效果。"
