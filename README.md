@@ -10,7 +10,7 @@ git clone https://github.com/leongaooo/web-performance-optimization-skill.git ~/
 
 装完问它一句「登录页从打开到能点登录，时间花在哪」，就该进入诊断，而不是直接给你改代码。
 
-[技能说明](SKILL.md) · [四行验收](#四行验收) · [HAR 工具](#内置工具把-har-瀑布读成业务等待) · [自证案例](#自证案例) · [实测对照](#实测对照) · [掘金长文](https://juejin.cn/post/7724997962058432552) · [长文草稿](docs/launch-article.md)
+[技能说明](SKILL.md) · [四行验收](#四行验收) · [HAR 工具](#内置工具把-har-瀑布读成业务等待) · [自证案例](#自证案例) · [实测对照](#实测对照) · [掘金长文](https://juejin.cn/post/7724997962058432552) · [DEV.to (EN)](https://dev.to/leongaooo/your-agent-should-measure-the-wait-before-it-optimizes-anything-41pd) · [长文草稿](docs/launch-article.md)
 
 ---
 

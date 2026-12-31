@@ -1,7 +1,8 @@
 # Your agent should measure the wait before it optimizes anything
 
-> Draft for DEV.to. Companion piece in Chinese: [launch-article.md](launch-article.md).
-> Rule for this piece: only numbers I actually produced this week; everything unverified is labelled unverified.
+> 已发布：https://dev.to/leongaooo/your-agent-should-measure-the-wait-before-it-optimizes-anything-41pd
+> 中文版：https://juejin.cn/post/7724997962058432552
+> 原则：只写这次真的跑出来的数字；没验证的部分标明没验证。
 
 ## The usual wrong prescription
 

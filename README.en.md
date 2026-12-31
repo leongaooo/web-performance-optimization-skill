@@ -8,6 +8,8 @@ A Chinese-language skill for AI coding agents (Claude Code, Codex, Cursor, Gemin
 git clone https://github.com/leongaooo/web-performance-optimization-skill.git ~/.claude/skills/web-performance-optimization
 ```
 
+[Read the write-up on DEV.to](https://dev.to/leongaooo/your-agent-should-measure-the-wait-before-it-optimizes-anything-41pd) · [中文长文](https://juejin.cn/post/7724997962058432552)
+
 ## What it does differently
 
 - Rewrites "slow" as an observable start/end event: navigation → login field editable, click filter → correct rows painted
